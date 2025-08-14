@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DN Investments — Research & Insights</title>
+  <meta name="description" content="Independent investment research, strategy briefs, and market insights. Education-focused. No client deposits handled through this site." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">DN<span>Investments</span></a>
+      <nav>
+        <a href="#strategy">Strategy</a>
+        <a href="#performance">Performance</a>
+        <a href="#faqs">FAQs</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Independent Investment Research & Strategy Briefs</h1>
+        <p>Education-first insights on markets, risk, and portfolio construction. <strong>This site does not accept funds or client deposits.</strong></p>
+        <a class="btn primary" href="#contact">Request a Strategy Call</a>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2>Why Work With Us</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Evidence‑Based</h3>
+          <p>Research distilled into clear, testable strategies with transparent assumptions.</p>
+        </div>
+        <div class="card">
+          <h3>Risk‑Aware</h3>
+          <p>Position sizing, drawdown control, and scenario analysis at the core.</p>
+        </div>
+        <div class="card">
+          <h3>Aligned</h3>
+          <p>Fee‑only research and education. No custody. No pooled funds. No promises of returns.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="strategy" class="alt">
+      <div class="container">
+        <h2>Our Strategy Framework</h2>
+        <ul class="checks">
+          <li>Macro regime mapping (growth, inflation, liquidity)</li>
+          <li>Multi‑asset diversification (equity, credit, rates, commodities)</li>
+          <li>Risk budgeting and volatility targeting</li>
+          <li>Rebalancing and tax‑aware holding periods</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="performance" class="container">
+      <h2>Illustrative Performance (Backtest)</h2>
+      <p class="muted">For education only. Hypothetical backtest, net of estimated costs. Past performance does not guarantee future results.</p>
+      <div class="perf">
+        <div class="perf-stat"><span class="label">CAGR</span><span class="value" id="cagr">—</span></div>
+        <div class="perf-stat"><span class="label">Max DD</span><span class="value" id="maxdd">—</span></div>
+        <div class="perf-stat"><span class="label">Sharpe</span><span class="value" id="sharpe">—</span></div>
+      </div>
+      <canvas id="equityChart" width="900" height="320" aria-label="Equity Curve"></canvas>
+    </section>
+
+    <section id="faqs" class="alt">
+      <div class="container">
+        <h2>FAQs</h2>
+        <details>
+          <summary>Do you take deposits or manage money?</summary>
+          <p>No. We provide research and education. We do not accept funds or manage client assets through this website.</p>
+        </details>
+        <details>
+          <summary>Are returns guaranteed?</summary>
+          <p>No. Markets are risky and unpredictable. We never promise or guarantee returns.</p>
+        </details>
+        <details>
+          <summary>Can I book a call?</summary>
+          <p>Yes — use the contact form below. We’ll discuss goals and whether our research fits your needs.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+        <label>
+          Your name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          What are you looking for?
+          <textarea name="message" rows="5" placeholder="e.g., portfolio review, strategy brief, speaking"></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+      <p class="muted tiny">By submitting, you agree to our communication policy. No financial advice. For education only.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Disclaimer:</strong> This website provides research and educational content only. We do not solicit or accept investments, deposits, or client funds. No performance is guaranteed. Investing involves risk, including loss of principal.</p>
+      <p class="tiny">© <span id="year"></span> DN Investments. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
